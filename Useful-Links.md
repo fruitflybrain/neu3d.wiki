@@ -1,0 +1,1 @@
+* How to publish and upgrade packages: [NPM Link](https://docs.npmjs.com/getting-started/publishing-npm-packages)
